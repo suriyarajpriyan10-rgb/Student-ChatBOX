@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "conv-seed-1",
+    "studentName": "Priya Menon",
+    "studentId": "AI2025011",
+    "title": "How do I apply for admission to B.Tech AI & Data Science",
+    "startedAt": "2026-12-22T03:35:00.000Z",
+    "updatedAt": "2026-12-22T03:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Admissions",
+    "satisfactionRating": 5,
+    "lastIntent": "admission_process",
+    "messages": [
+      {
+        "id": "msg-u-1",
+        "role": "user",
+        "content": "How do I apply for admission to B.Tech AI & Data Science?",
+        "timestamp": "2026-12-22T03:35:00.000Z"
+      },
+      {
+        "id": "msg-a-1",
+        "role": "assistant",
+        "content": "Applications are submitted online through admissions.dataalcott.edu with your marksheets and ₹750 application fee.",
+        "timestamp": "2026-12-22T03:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "How do I apply for admission to B.Tech AI & Data Science?",
+          "normalizedText": "how do i apply for admission to btech ai  data science",
+          "tokens": [
+            "how",
+            "do",
+            "i",
+            "apply",
+            "for",
+            "admission",
+            "to",
+            "b.tech"
+          ],
+          "filteredTokens": [
+            "apply",
+            "admission",
+            "b.tech",
+            "data",
+            "science?"
+          ],
+          "stemmedTokens": [
+            "apply",
+            "admission",
+            "b.tech",
+            "data",
+            "science?"
+          ],
+          "entities": [],
+          "topIntent": "admission_process",
+          "category": "Admissions",
+          "confidence": 0.91,
+          "candidates": [
+            {
+              "intent": "admission_process",
+              "category": "Admissions",
+              "confidence": 0.91,
+              "cosineScore": 0.87,
+              "lrProbability": 0.84
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 18
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-2",
+    "studentName": "Arjun Karthik",
+    "studentId": "CS2024018",
+    "title": "Why is my semester 5 hall ticket missing from the portal",
+    "startedAt": "2026-12-22T05:35:00.000Z",
+    "updatedAt": "2026-12-22T05:35:00.000Z",
+    "status": "escalated",
+    "primaryCategory": "Examinations",
+    "satisfactionRating": 3,
+    "lastIntent": "hall_ticket",
+    "messages": [
+      {
+        "id": "msg-u-2",
+        "role": "user",
+        "content": "Why is my semester 5 hall ticket missing from the portal?",
+        "timestamp": "2026-12-22T05:35:00.000Z"
+      },
+      {
+        "id": "msg-a-2",
+        "role": "assistant",
+        "content": "Please verify you have zero dues and 75% attendance. Since your issue looks account-specific, you can escalate with a ticket.",
+        "timestamp": "2026-12-22T05:35:00.000Z",
+        "feedback": null,
+        "nlp": {
+          "originalText": "Why is my semester 5 hall ticket missing from the portal?",
+          "normalizedText": "why is my semester 5 hall ticket missing from the portal",
+          "tokens": [
+            "why",
+            "is",
+            "my",
+            "semester",
+            "5",
+            "hall",
+            "ticket",
+            "missing"
+          ],
+          "filteredTokens": [
+            "semester",
+            "hall",
+            "ticket",
+            "missing",
+            "from"
+          ],
+          "stemmedTokens": [
+            "semester",
+            "hall",
+            "ticket",
+            "missing",
+            "from"
+          ],
+          "entities": [],
+          "topIntent": "hall_ticket",
+          "category": "Examinations",
+          "confidence": 0.64,
+          "candidates": [
+            {
+              "intent": "hall_ticket",
+              "category": "Examinations",
+              "confidence": 0.64,
+              "cosineScore": 0.61,
+              "lrProbability": 0.59
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 24
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-3",
+    "studentName": "Karthik Reddy",
+    "studentId": "CS2024088",
+    "title": "What is the annual tuition fee for B.Tech CSE?",
+    "startedAt": "2026-12-21T04:35:00.000Z",
+    "updatedAt": "2026-12-21T04:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Fees & Scholarships",
+    "satisfactionRating": 5,
+    "lastIntent": "tuition_fees",
+    "messages": [
+      {
+        "id": "msg-u-3",
+        "role": "user",
+        "content": "What is the annual tuition fee for B.Tech CSE?",
+        "timestamp": "2026-12-21T04:35:00.000Z"
+      },
+      {
+        "id": "msg-a-3",
+        "role": "assistant",
+        "content": "Annual tuition fees for B.Tech (CSE / AI & DS) are ₹1,45,000, excluding exam and hostel charges.",
+        "timestamp": "2026-12-21T04:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "What is the annual tuition fee for B.Tech CSE?",
+          "normalizedText": "what is the annual tuition fee for btech cse",
+          "tokens": [
+            "what",
+            "is",
+            "the",
+            "annual",
+            "tuition",
+            "fee",
+            "for",
+            "b.tech"
+          ],
+          "filteredTokens": [
+            "what",
+            "annual",
+            "tuition",
+            "b.tech",
+            "cse?"
+          ],
+          "stemmedTokens": [
+            "what",
+            "annual",
+            "tuition",
+            "b.tech",
+            "cse?"
+          ],
+          "entities": [],
+          "topIntent": "tuition_fees",
+          "category": "Fees & Scholarships",
+          "confidence": 0.94,
+          "candidates": [
+            {
+              "intent": "tuition_fees",
+              "category": "Fees & Scholarships",
+              "confidence": 0.94,
+              "cosineScore": 0.9,
+              "lrProbability": 0.86
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-4",
+    "studentName": "Meera Nair",
+    "studentId": "AI2024042",
+    "title": "My UPI payment got debited twice for semester fee",
+    "startedAt": "2026-12-21T08:35:00.000Z",
+    "updatedAt": "2026-12-21T08:35:00.000Z",
+    "status": "escalated",
+    "primaryCategory": "Fees & Scholarships",
+    "satisfactionRating": 2,
+    "lastIntent": "fee_payment",
+    "messages": [
+      {
+        "id": "msg-u-4",
+        "role": "user",
+        "content": "My UPI payment got debited twice for semester fee",
+        "timestamp": "2026-12-21T08:35:00.000Z"
+      },
+      {
+        "id": "msg-a-4",
+        "role": "assistant",
+        "content": "I could not confirm payment reconciliation automatically. Please raise a ticket so Accounts can verify your UPI reference.",
+        "timestamp": "2026-12-21T08:35:00.000Z",
+        "feedback": "down",
+        "nlp": {
+          "originalText": "My UPI payment got debited twice for semester fee",
+          "normalizedText": "my upi payment got debited twice for semester fee",
+          "tokens": [
+            "my",
+            "upi",
+            "payment",
+            "got",
+            "debited",
+            "twice",
+            "for",
+            "semester"
+          ],
+          "filteredTokens": [
+            "payment",
+            "debited",
+            "twice",
+            "semester"
+          ],
+          "stemmedTokens": [
+            "payment",
+            "debited",
+            "twice",
+            "semester"
+          ],
+          "entities": [],
+          "topIntent": "fee_payment",
+          "category": "Fees & Scholarships",
+          "confidence": 0.36,
+          "candidates": [
+            {
+              "intent": "fee_payment",
+              "category": "Fees & Scholarships",
+              "confidence": 0.36,
+              "cosineScore": 0.35,
+              "lrProbability": 0.33
+            }
+          ],
+          "resolved": false,
+          "engineSource": "fallback",
+          "responseTimeMs": 29
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-5",
+    "studentName": "Sneha Iyer",
+    "studentId": "DS2024019",
+    "title": "Which top companies recruit from campus placements?",
+    "startedAt": "2026-12-21T11:35:00.000Z",
+    "updatedAt": "2026-12-21T11:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Placements & Careers",
+    "satisfactionRating": 5,
+    "lastIntent": "placement_stats",
+    "messages": [
+      {
+        "id": "msg-u-5",
+        "role": "user",
+        "content": "Which top companies recruit from campus placements?",
+        "timestamp": "2026-12-21T11:35:00.000Z"
+      },
+      {
+        "id": "msg-a-5",
+        "role": "assistant",
+        "content": "Top recruiters include Microsoft, TCS Digital, Infosys, Zoho, Deloitte, Amazon, and Bosch with a 93.4% placement rate.",
+        "timestamp": "2026-12-21T11:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "Which top companies recruit from campus placements?",
+          "normalizedText": "which top companies recruit from campus placements",
+          "tokens": [
+            "which",
+            "top",
+            "companies",
+            "recruit",
+            "from",
+            "campus",
+            "placements?"
+          ],
+          "filteredTokens": [
+            "which",
+            "companies",
+            "recruit",
+            "from",
+            "campus"
+          ],
+          "stemmedTokens": [
+            "which",
+            "companies",
+            "recruit",
+            "from",
+            "campus"
+          ],
+          "entities": [],
+          "topIntent": "placement_stats",
+          "category": "Placements & Careers",
+          "confidence": 0.89,
+          "candidates": [
+            {
+              "intent": "placement_stats",
+              "category": "Placements & Careers",
+              "confidence": 0.89,
+              "cosineScore": 0.85,
+              "lrProbability": 0.82
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 19
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-6",
+    "studentName": "Rohan Kulkarni",
+    "studentId": "EC2023104",
+    "title": "Do hostel blocks offer AC rooms and high-speed Wi-Fi?",
+    "startedAt": "2026-12-20T05:35:00.000Z",
+    "updatedAt": "2026-12-20T05:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Hostel & Dining",
+    "satisfactionRating": 4,
+    "lastIntent": "hostel_facilities",
+    "messages": [
+      {
+        "id": "msg-u-6",
+        "role": "user",
+        "content": "Do hostel blocks offer AC rooms and high-speed Wi-Fi?",
+        "timestamp": "2026-12-20T05:35:00.000Z"
+      },
+      {
+        "id": "msg-a-6",
+        "role": "assistant",
+        "content": "Yes! Single AC and Twin-Sharing AC rooms are available with 24/7 power backup, Wi-Fi, laundry, and study lounges.",
+        "timestamp": "2026-12-20T05:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "Do hostel blocks offer AC rooms and high-speed Wi-Fi?",
+          "normalizedText": "do hostel blocks offer ac rooms and highspeed wifi",
+          "tokens": [
+            "do",
+            "hostel",
+            "blocks",
+            "offer",
+            "ac",
+            "rooms",
+            "and",
+            "high-speed"
+          ],
+          "filteredTokens": [
+            "hostel",
+            "blocks",
+            "offer",
+            "rooms",
+            "high-speed"
+          ],
+          "stemmedTokens": [
+            "hostel",
+            "blocks",
+            "offer",
+            "rooms",
+            "high-speed"
+          ],
+          "entities": [],
+          "topIntent": "hostel_facilities",
+          "category": "Hostel & Dining",
+          "confidence": 0.88,
+          "candidates": [
+            {
+              "intent": "hostel_facilities",
+              "category": "Hostel & Dining",
+              "confidence": 0.88,
+              "cosineScore": 0.84,
+              "lrProbability": 0.81
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 21
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-7",
+    "studentName": "Aditya Verma",
+    "studentId": "IT2024052",
+    "title": "What are the library opening hours on Sunday?",
+    "startedAt": "2026-12-20T09:35:00.000Z",
+    "updatedAt": "2026-12-20T09:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Library Services",
+    "satisfactionRating": 5,
+    "lastIntent": "library_timings",
+    "messages": [
+      {
+        "id": "msg-u-7",
+        "role": "user",
+        "content": "What are the library opening hours on Sunday?",
+        "timestamp": "2026-12-20T09:35:00.000Z"
+      },
+      {
+        "id": "msg-a-7",
+        "role": "assistant",
+        "content": "The Central Library is open Sundays from 9:00 AM to 5:00 PM, and Monday–Saturday from 8:00 AM to 9:00 PM.",
+        "timestamp": "2026-12-20T09:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "What are the library opening hours on Sunday?",
+          "normalizedText": "what are the library opening hours on sunday",
+          "tokens": [
+            "what",
+            "are",
+            "the",
+            "library",
+            "opening",
+            "hours",
+            "on",
+            "sunday?"
+          ],
+          "filteredTokens": [
+            "what",
+            "library",
+            "opening",
+            "hours",
+            "sunday?"
+          ],
+          "stemmedTokens": [
+            "what",
+            "library",
+            "opening",
+            "hours",
+            "sunday?"
+          ],
+          "entities": [],
+          "topIntent": "library_timings",
+          "category": "Library Services",
+          "confidence": 0.92,
+          "candidates": [
+            {
+              "intent": "library_timings",
+              "category": "Library Services",
+              "confidence": 0.92,
+              "cosineScore": 0.88,
+              "lrProbability": 0.85
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 16
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-8",
+    "studentName": "Harini Krishnan",
+    "studentId": "CS2025004",
+    "title": "What postgraduate AI and data science courses are offere",
+    "startedAt": "2026-12-19T03:35:00.000Z",
+    "updatedAt": "2026-12-19T03:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Courses",
+    "satisfactionRating": 5,
+    "lastIntent": "courses_offered",
+    "messages": [
+      {
+        "id": "msg-u-8",
+        "role": "user",
+        "content": "What postgraduate AI and data science courses are offered?",
+        "timestamp": "2026-12-19T03:35:00.000Z"
+      },
+      {
+        "id": "msg-a-8",
+        "role": "assistant",
+        "content": "We offer M.Tech (AI & ML, Cybersecurity), MCA, M.Sc Data Analytics, and MBA.",
+        "timestamp": "2026-12-19T03:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "What postgraduate AI and data science courses are offered?",
+          "normalizedText": "what postgraduate ai and data science courses are offered",
+          "tokens": [
+            "what",
+            "postgraduate",
+            "ai",
+            "and",
+            "data",
+            "science",
+            "courses",
+            "are"
+          ],
+          "filteredTokens": [
+            "what",
+            "postgraduate",
+            "data",
+            "science",
+            "courses"
+          ],
+          "stemmedTokens": [
+            "what",
+            "postgraduate",
+            "data",
+            "science",
+            "courses"
+          ],
+          "entities": [],
+          "topIntent": "courses_offered",
+          "category": "Courses",
+          "confidence": 0.86,
+          "candidates": [
+            {
+              "intent": "courses_offered",
+              "category": "Courses",
+              "confidence": 0.86,
+              "cosineScore": 0.83,
+              "lrProbability": 0.79
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 17
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-9",
+    "studentName": "Nikhil Joseph",
+    "studentId": "ME2023061",
+    "title": "Can I bring a mini refrigerator into my hostel study des",
+    "startedAt": "2026-12-19T07:35:00.000Z",
+    "updatedAt": "2026-12-19T07:35:00.000Z",
+    "status": "unresolved",
+    "primaryCategory": "Unresolved",
+    "satisfactionRating": 2,
+    "lastIntent": "fallback",
+    "messages": [
+      {
+        "id": "msg-u-9",
+        "role": "user",
+        "content": "Can I bring a mini refrigerator into my hostel study desk?",
+        "timestamp": "2026-12-19T07:35:00.000Z"
+      },
+      {
+        "id": "msg-a-9",
+        "role": "assistant",
+        "content": "I could not confidently match your query to our current FAQ knowledge base.",
+        "timestamp": "2026-12-19T07:35:00.000Z",
+        "feedback": "down",
+        "nlp": {
+          "originalText": "Can I bring a mini refrigerator into my hostel study desk?",
+          "normalizedText": "can i bring a mini refrigerator into my hostel study desk",
+          "tokens": [
+            "can",
+            "i",
+            "bring",
+            "a",
+            "mini",
+            "refrigerator",
+            "into",
+            "my"
+          ],
+          "filteredTokens": [
+            "bring",
+            "mini",
+            "refrigerator",
+            "into",
+            "hostel"
+          ],
+          "stemmedTokens": [
+            "bring",
+            "mini",
+            "refrigerator",
+            "into",
+            "hostel"
+          ],
+          "entities": [],
+          "topIntent": "fallback",
+          "category": "Unresolved",
+          "confidence": 0.28,
+          "candidates": [
+            {
+              "intent": "fallback",
+              "category": "Conversational",
+              "confidence": 0.28,
+              "cosineScore": 0.27,
+              "lrProbability": 0.26
+            }
+          ],
+          "resolved": false,
+          "engineSource": "fallback",
+          "responseTimeMs": 26
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-10",
+    "studentName": "Kavya Patel",
+    "studentId": "DS2023029",
+    "title": "Are merit scholarships available for 9.0 CGPA students?",
+    "startedAt": "2026-12-18T04:35:00.000Z",
+    "updatedAt": "2026-12-18T04:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Fees & Scholarships",
+    "satisfactionRating": 5,
+    "lastIntent": "scholarships",
+    "messages": [
+      {
+        "id": "msg-u-10",
+        "role": "user",
+        "content": "Are merit scholarships available for 9.0 CGPA students?",
+        "timestamp": "2026-12-18T04:35:00.000Z"
+      },
+      {
+        "id": "msg-a-10",
+        "role": "assistant",
+        "content": "Yes! Merit Scholarships cover 25%–100% of tuition fees for students scoring above 90% or maintaining CGPA above 9.0.",
+        "timestamp": "2026-12-18T04:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "Are merit scholarships available for 9.0 CGPA students?",
+          "normalizedText": "are merit scholarships available for 90 cgpa students",
+          "tokens": [
+            "are",
+            "merit",
+            "scholarships",
+            "available",
+            "for",
+            "9.0",
+            "cgpa",
+            "students?"
+          ],
+          "filteredTokens": [
+            "merit",
+            "scholarships",
+            "available",
+            "cgpa",
+            "students?"
+          ],
+          "stemmedTokens": [
+            "merit",
+            "scholarships",
+            "available",
+            "cgpa",
+            "students?"
+          ],
+          "entities": [],
+          "topIntent": "scholarships",
+          "category": "Fees & Scholarships",
+          "confidence": 0.93,
+          "candidates": [
+            {
+              "intent": "scholarships",
+              "category": "Fees & Scholarships",
+              "confidence": 0.93,
+              "cosineScore": 0.89,
+              "lrProbability": 0.86
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 15
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-11",
+    "studentName": "Divya Subramanian",
+    "studentId": "IT2023077",
+    "title": "How do I access IEEE journals from home?",
+    "startedAt": "2026-12-18T10:35:00.000Z",
+    "updatedAt": "2026-12-18T10:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Library Services",
+    "satisfactionRating": 4,
+    "lastIntent": "digital_library",
+    "messages": [
+      {
+        "id": "msg-u-11",
+        "role": "user",
+        "content": "How do I access IEEE journals from home?",
+        "timestamp": "2026-12-18T10:35:00.000Z"
+      },
+      {
+        "id": "msg-a-11",
+        "role": "assistant",
+        "content": "Log in to elibrary.dataalcott.edu using your institutional email and campus VPN credentials.",
+        "timestamp": "2026-12-18T10:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "How do I access IEEE journals from home?",
+          "normalizedText": "how do i access ieee journals from home",
+          "tokens": [
+            "how",
+            "do",
+            "i",
+            "access",
+            "ieee",
+            "journals",
+            "from",
+            "home?"
+          ],
+          "filteredTokens": [
+            "access",
+            "ieee",
+            "journals",
+            "from",
+            "home?"
+          ],
+          "stemmedTokens": [
+            "access",
+            "ieee",
+            "journals",
+            "from",
+            "home?"
+          ],
+          "entities": [],
+          "topIntent": "digital_library",
+          "category": "Library Services",
+          "confidence": 0.84,
+          "candidates": [
+            {
+              "intent": "digital_library",
+              "category": "Library Services",
+              "confidence": 0.84,
+              "cosineScore": 0.81,
+              "lrProbability": 0.77
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-12",
+    "studentName": "Sanjay Kumar",
+    "studentId": "CS2024102",
+    "title": "When do even-semester final exams start?",
+    "startedAt": "2026-12-17T05:35:00.000Z",
+    "updatedAt": "2026-12-17T05:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Examinations",
+    "satisfactionRating": 4,
+    "lastIntent": "exam_schedule",
+    "messages": [
+      {
+        "id": "msg-u-12",
+        "role": "user",
+        "content": "When do even-semester final exams start?",
+        "timestamp": "2026-12-17T05:35:00.000Z"
+      },
+      {
+        "id": "msg-a-12",
+        "role": "assistant",
+        "content": "Even-semester final exams run from late April to May, with timetables posted 3 weeks prior.",
+        "timestamp": "2026-12-17T05:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "When do even-semester final exams start?",
+          "normalizedText": "when do evensemester final exams start",
+          "tokens": [
+            "when",
+            "do",
+            "even-semester",
+            "final",
+            "exams",
+            "start?"
+          ],
+          "filteredTokens": [
+            "when",
+            "even-semester",
+            "final",
+            "exams",
+            "start?"
+          ],
+          "stemmedTokens": [
+            "when",
+            "even-semester",
+            "final",
+            "exams",
+            "start?"
+          ],
+          "entities": [],
+          "topIntent": "exam_schedule",
+          "category": "Examinations",
+          "confidence": 0.88,
+          "candidates": [
+            {
+              "intent": "exam_schedule",
+              "category": "Examinations",
+              "confidence": 0.88,
+              "cosineScore": 0.84,
+              "lrProbability": 0.81
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 16
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-13",
+    "studentName": "Tanvi Deshmukh",
+    "studentId": "AI2024071",
+    "title": "Does the college offer summer internship training?",
+    "startedAt": "2026-12-17T09:35:00.000Z",
+    "updatedAt": "2026-12-17T09:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Placements & Careers",
+    "satisfactionRating": 5,
+    "lastIntent": "internship_support",
+    "messages": [
+      {
+        "id": "msg-u-13",
+        "role": "user",
+        "content": "Does the college offer summer internship training?",
+        "timestamp": "2026-12-17T09:35:00.000Z"
+      },
+      {
+        "id": "msg-a-13",
+        "role": "assistant",
+        "content": "Yes, mandatory aptitude, coding, mock interviews, and internship referrals begin from Semester 4.",
+        "timestamp": "2026-12-17T09:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "Does the college offer summer internship training?",
+          "normalizedText": "does the college offer summer internship training",
+          "tokens": [
+            "does",
+            "the",
+            "college",
+            "offer",
+            "summer",
+            "internship",
+            "training?"
+          ],
+          "filteredTokens": [
+            "does",
+            "college",
+            "offer",
+            "summer",
+            "internship"
+          ],
+          "stemmedTokens": [
+            "does",
+            "college",
+            "offer",
+            "summer",
+            "internship"
+          ],
+          "entities": [],
+          "topIntent": "internship_support",
+          "category": "Placements & Careers",
+          "confidence": 0.87,
+          "candidates": [
+            {
+              "intent": "internship_support",
+              "category": "Placements & Careers",
+              "confidence": 0.87,
+              "cosineScore": 0.84,
+              "lrProbability": 0.8
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 18
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-14",
+    "studentName": "Vikramaditya Rao",
+    "studentId": "CS2025009",
+    "title": "How do I apply for a bonafide certificate?",
+    "startedAt": "2026-12-16T06:35:00.000Z",
+    "updatedAt": "2026-12-16T06:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "General & Contact",
+    "satisfactionRating": 5,
+    "lastIntent": "bonafide_transcript",
+    "messages": [
+      {
+        "id": "msg-u-14",
+        "role": "user",
+        "content": "How do I apply for a bonafide certificate?",
+        "timestamp": "2026-12-16T06:35:00.000Z"
+      },
+      {
+        "id": "msg-a-14",
+        "role": "assistant",
+        "content": "Request it digitally under Student Portal → Services → Certificates. Issued free within 2 working days.",
+        "timestamp": "2026-12-16T06:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "How do I apply for a bonafide certificate?",
+          "normalizedText": "how do i apply for a bonafide certificate",
+          "tokens": [
+            "how",
+            "do",
+            "i",
+            "apply",
+            "for",
+            "a",
+            "bonafide",
+            "certificate?"
+          ],
+          "filteredTokens": [
+            "apply",
+            "bonafide",
+            "certificate?"
+          ],
+          "stemmedTokens": [
+            "apply",
+            "bonafide",
+            "certificate?"
+          ],
+          "entities": [],
+          "topIntent": "bonafide_transcript",
+          "category": "General & Contact",
+          "confidence": 0.91,
+          "candidates": [
+            {
+              "intent": "bonafide_transcript",
+              "category": "General & Contact",
+              "confidence": 0.91,
+              "cosineScore": 0.87,
+              "lrProbability": 0.84
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 17
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-15",
+    "studentName": "Lakshmi Priya",
+    "studentId": "EC2024033",
+    "title": "What is the minimum attendance required for exams?",
+    "startedAt": "2026-12-16T12:35:00.000Z",
+    "updatedAt": "2026-12-16T12:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Courses",
+    "satisfactionRating": 5,
+    "lastIntent": "attendance_policy",
+    "messages": [
+      {
+        "id": "msg-u-15",
+        "role": "user",
+        "content": "What is the minimum attendance required for exams?",
+        "timestamp": "2026-12-16T12:35:00.000Z"
+      },
+      {
+        "id": "msg-a-15",
+        "role": "assistant",
+        "content": "Minimum 75% attendance is required per course, with medical condonation up to 10% granted by the Dean.",
+        "timestamp": "2026-12-16T12:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "What is the minimum attendance required for exams?",
+          "normalizedText": "what is the minimum attendance required for exams",
+          "tokens": [
+            "what",
+            "is",
+            "the",
+            "minimum",
+            "attendance",
+            "required",
+            "for",
+            "exams?"
+          ],
+          "filteredTokens": [
+            "what",
+            "minimum",
+            "attendance",
+            "required",
+            "exams?"
+          ],
+          "stemmedTokens": [
+            "what",
+            "minimum",
+            "attendance",
+            "required",
+            "exams?"
+          ],
+          "entities": [],
+          "topIntent": "attendance_policy",
+          "category": "Courses",
+          "confidence": 0.95,
+          "candidates": [
+            {
+              "intent": "attendance_policy",
+              "category": "Courses",
+              "confidence": 0.95,
+              "cosineScore": 0.91,
+              "lrProbability": 0.87
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 13
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-16",
+    "studentName": "Pranav Joshi",
+    "studentId": "CS2023090",
+    "title": "How much are hostel and mess fees per year?",
+    "startedAt": "2026-12-15T04:35:00.000Z",
+    "updatedAt": "2026-12-15T04:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Hostel & Dining",
+    "satisfactionRating": 4,
+    "lastIntent": "hostel_fees_mess",
+    "messages": [
+      {
+        "id": "msg-u-16",
+        "role": "user",
+        "content": "How much are hostel and mess fees per year?",
+        "timestamp": "2026-12-15T04:35:00.000Z"
+      },
+      {
+        "id": "msg-a-16",
+        "role": "assistant",
+        "content": "Hostel fees range from ₹68,000 to ₹1,18,000 annually, and mess dining is ₹42,000 per academic year.",
+        "timestamp": "2026-12-15T04:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "How much are hostel and mess fees per year?",
+          "normalizedText": "how much are hostel and mess fees per year",
+          "tokens": [
+            "how",
+            "much",
+            "are",
+            "hostel",
+            "and",
+            "mess",
+            "fees",
+            "per"
+          ],
+          "filteredTokens": [
+            "much",
+            "hostel",
+            "mess",
+            "fees",
+            "year?"
+          ],
+          "stemmedTokens": [
+            "much",
+            "hostel",
+            "mess",
+            "fees",
+            "year?"
+          ],
+          "entities": [],
+          "topIntent": "hostel_fees_mess",
+          "category": "Hostel & Dining",
+          "confidence": 0.9,
+          "candidates": [
+            {
+              "intent": "hostel_fees_mess",
+              "category": "Hostel & Dining",
+              "confidence": 0.9,
+              "cosineScore": 0.86,
+              "lrProbability": 0.83
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 19
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-17",
+    "studentName": "Ananya Sharma",
+    "studentId": "DS2024055",
+    "title": "What are the college bus pass timings and fees?",
+    "startedAt": "2026-12-14T08:35:00.000Z",
+    "updatedAt": "2026-12-14T08:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Campus Facilities",
+    "satisfactionRating": 4,
+    "lastIntent": "campus_transport",
+    "messages": [
+      {
+        "id": "msg-u-17",
+        "role": "user",
+        "content": "What are the college bus pass timings and fees?",
+        "timestamp": "2026-12-14T08:35:00.000Z"
+      },
+      {
+        "id": "msg-a-17",
+        "role": "assistant",
+        "content": "28 GPS-tracked bus routes run morning and evening. Annual fees range from ₹18,000 to ₹32,000.",
+        "timestamp": "2026-12-14T08:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "What are the college bus pass timings and fees?",
+          "normalizedText": "what are the college bus pass timings and fees",
+          "tokens": [
+            "what",
+            "are",
+            "the",
+            "college",
+            "bus",
+            "pass",
+            "timings",
+            "and"
+          ],
+          "filteredTokens": [
+            "what",
+            "college",
+            "pass",
+            "timings",
+            "fees?"
+          ],
+          "stemmedTokens": [
+            "what",
+            "college",
+            "pass",
+            "timings",
+            "fees?"
+          ],
+          "entities": [],
+          "topIntent": "campus_transport",
+          "category": "Campus Facilities",
+          "confidence": 0.85,
+          "candidates": [
+            {
+              "intent": "campus_transport",
+              "category": "Campus Facilities",
+              "confidence": 0.85,
+              "cosineScore": 0.82,
+              "lrProbability": 0.78
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 21
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-18",
+    "studentName": "Gautam Menon",
+    "studentId": "AI2023015",
+    "title": "How do I reset my student portal password?",
+    "startedAt": "2026-12-13T03:35:00.000Z",
+    "updatedAt": "2026-12-13T03:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Campus Facilities",
+    "satisfactionRating": 5,
+    "lastIntent": "wifi_it_support",
+    "messages": [
+      {
+        "id": "msg-u-18",
+        "role": "user",
+        "content": "How do I reset my student portal password?",
+        "timestamp": "2026-12-13T03:35:00.000Z"
+      },
+      {
+        "id": "msg-a-18",
+        "role": "assistant",
+        "content": "Use Forgot Password at portal.dataalcott.edu or visit IT Support Desk in Academic Block B, Room 104.",
+        "timestamp": "2026-12-13T03:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "How do I reset my student portal password?",
+          "normalizedText": "how do i reset my student portal password",
+          "tokens": [
+            "how",
+            "do",
+            "i",
+            "reset",
+            "my",
+            "student",
+            "portal",
+            "password?"
+          ],
+          "filteredTokens": [
+            "reset",
+            "student",
+            "portal",
+            "password?"
+          ],
+          "stemmedTokens": [
+            "reset",
+            "student",
+            "portal",
+            "password?"
+          ],
+          "entities": [],
+          "topIntent": "wifi_it_support",
+          "category": "Campus Facilities",
+          "confidence": 0.92,
+          "candidates": [
+            {
+              "intent": "wifi_it_support",
+              "category": "Campus Facilities",
+              "confidence": 0.92,
+              "cosineScore": 0.88,
+              "lrProbability": 0.85
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 15
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-19",
+    "studentName": "Ishita Banerjee",
+    "studentId": "CS2025064",
+    "title": "What percentage is required for B.Tech admission eligibi",
+    "startedAt": "2026-12-12T07:35:00.000Z",
+    "updatedAt": "2026-12-12T07:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Admissions",
+    "satisfactionRating": 5,
+    "lastIntent": "admission_eligibility",
+    "messages": [
+      {
+        "id": "msg-u-19",
+        "role": "user",
+        "content": "What percentage is required for B.Tech admission eligibility?",
+        "timestamp": "2026-12-12T07:35:00.000Z"
+      },
+      {
+        "id": "msg-a-19",
+        "role": "assistant",
+        "content": "Minimum 60% aggregate in Physics, Chemistry, and Mathematics in Class 12 or equivalent.",
+        "timestamp": "2026-12-12T07:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "What percentage is required for B.Tech admission eligibility?",
+          "normalizedText": "what percentage is required for btech admission eligibility",
+          "tokens": [
+            "what",
+            "percentage",
+            "is",
+            "required",
+            "for",
+            "b.tech",
+            "admission",
+            "eligibility?"
+          ],
+          "filteredTokens": [
+            "what",
+            "percentage",
+            "required",
+            "b.tech",
+            "admission"
+          ],
+          "stemmedTokens": [
+            "what",
+            "percentage",
+            "required",
+            "b.tech",
+            "admission"
+          ],
+          "entities": [],
+          "topIntent": "admission_eligibility",
+          "category": "Admissions",
+          "confidence": 0.93,
+          "candidates": [
+            {
+              "intent": "admission_eligibility",
+              "category": "Admissions",
+              "confidence": 0.93,
+              "cosineScore": 0.89,
+              "lrProbability": 0.86
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-20",
+    "studentName": "Rahul Dev",
+    "studentId": "IT2024041",
+    "title": "Are international exchange programs open for second year",
+    "startedAt": "2026-12-11T10:35:00.000Z",
+    "updatedAt": "2026-12-11T10:35:00.000Z",
+    "status": "unresolved",
+    "primaryCategory": "Unresolved",
+    "satisfactionRating": 3,
+    "lastIntent": "fallback",
+    "messages": [
+      {
+        "id": "msg-u-20",
+        "role": "user",
+        "content": "Are international exchange programs open for second year robotics club?",
+        "timestamp": "2026-12-11T10:35:00.000Z"
+      },
+      {
+        "id": "msg-a-20",
+        "role": "assistant",
+        "content": "I could not confidently match your query to our current FAQ knowledge base.",
+        "timestamp": "2026-12-11T10:35:00.000Z",
+        "feedback": null,
+        "nlp": {
+          "originalText": "Are international exchange programs open for second year robotics club?",
+          "normalizedText": "are international exchange programs open for second year robotics club",
+          "tokens": [
+            "are",
+            "international",
+            "exchange",
+            "programs",
+            "open",
+            "for",
+            "second",
+            "year"
+          ],
+          "filteredTokens": [
+            "international",
+            "exchange",
+            "programs",
+            "open",
+            "second"
+          ],
+          "stemmedTokens": [
+            "international",
+            "exchange",
+            "programs",
+            "open",
+            "second"
+          ],
+          "entities": [],
+          "topIntent": "fallback",
+          "category": "Unresolved",
+          "confidence": 0.31,
+          "candidates": [
+            {
+              "intent": "fallback",
+              "category": "Conversational",
+              "confidence": 0.31,
+              "cosineScore": 0.3,
+              "lrProbability": 0.29
+            }
+          ],
+          "resolved": false,
+          "engineSource": "fallback",
+          "responseTimeMs": 27
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-21",
+    "studentName": "Shruti Rajan",
+    "studentId": "DS2025023",
+    "title": "How can I apply for exam paper revaluation?",
+    "startedAt": "2026-12-10T04:35:00.000Z",
+    "updatedAt": "2026-12-10T04:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "Examinations",
+    "satisfactionRating": 4,
+    "lastIntent": "exam_results",
+    "messages": [
+      {
+        "id": "msg-u-21",
+        "role": "user",
+        "content": "How can I apply for exam paper revaluation?",
+        "timestamp": "2026-12-10T04:35:00.000Z"
+      },
+      {
+        "id": "msg-a-21",
+        "role": "assistant",
+        "content": "Apply online within 7 days of result declaration with a ₹400 fee per paper.",
+        "timestamp": "2026-12-10T04:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "How can I apply for exam paper revaluation?",
+          "normalizedText": "how can i apply for exam paper revaluation",
+          "tokens": [
+            "how",
+            "can",
+            "i",
+            "apply",
+            "for",
+            "exam",
+            "paper",
+            "revaluation?"
+          ],
+          "filteredTokens": [
+            "apply",
+            "exam",
+            "paper",
+            "revaluation?"
+          ],
+          "stemmedTokens": [
+            "apply",
+            "exam",
+            "paper",
+            "revaluation?"
+          ],
+          "entities": [],
+          "topIntent": "exam_results",
+          "category": "Examinations",
+          "confidence": 0.89,
+          "candidates": [
+            {
+              "intent": "exam_results",
+              "category": "Examinations",
+              "confidence": 0.89,
+              "cosineScore": 0.85,
+              "lrProbability": 0.82
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 18
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv-seed-22",
+    "studentName": "Deepak Varma",
+    "studentId": "EC2025008",
+    "title": "What is the contact number for the student helpdesk?",
+    "startedAt": "2026-12-09T05:35:00.000Z",
+    "updatedAt": "2026-12-09T05:35:00.000Z",
+    "status": "resolved",
+    "primaryCategory": "General & Contact",
+    "satisfactionRating": 5,
+    "lastIntent": "contact_helpdesk",
+    "messages": [
+      {
+        "id": "msg-u-22",
+        "role": "user",
+        "content": "What is the contact number for the student helpdesk?",
+        "timestamp": "2026-12-09T05:35:00.000Z"
+      },
+      {
+        "id": "msg-a-22",
+        "role": "assistant",
+        "content": "Call +91 44 2815 4400 or email helpdesk@dataalcott.edu Monday–Saturday, 9:00 AM–5:30 PM.",
+        "timestamp": "2026-12-09T05:35:00.000Z",
+        "feedback": "up",
+        "nlp": {
+          "originalText": "What is the contact number for the student helpdesk?",
+          "normalizedText": "what is the contact number for the student helpdesk",
+          "tokens": [
+            "what",
+            "is",
+            "the",
+            "contact",
+            "number",
+            "for",
+            "the",
+            "student"
+          ],
+          "filteredTokens": [
+            "what",
+            "contact",
+            "number",
+            "student",
+            "helpdesk?"
+          ],
+          "stemmedTokens": [
+            "what",
+            "contact",
+            "number",
+            "student",
+            "helpdesk?"
+          ],
+          "entities": [],
+          "topIntent": "contact_helpdesk",
+          "category": "General & Contact",
+          "confidence": 0.94,
+          "candidates": [
+            {
+              "intent": "contact_helpdesk",
+              "category": "General & Contact",
+              "confidence": 0.94,
+              "cosineScore": 0.9,
+              "lrProbability": 0.86
+            }
+          ],
+          "resolved": true,
+          "engineSource": "nlp_classifier",
+          "responseTimeMs": 14
+        }
+      }
+    ]
+  }
+]

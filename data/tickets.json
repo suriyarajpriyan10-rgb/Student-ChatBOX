@@ -1,0 +1,126 @@
+[
+  {
+    "id": "TKT-1041",
+    "subject": "Hall ticket missing for Semester 5 exam",
+    "description": "My attendance is 82% and fees are paid, but the hall ticket PDF is not showing in the Student Portal under Examinations.",
+    "category": "Examinations",
+    "priority": "High",
+    "status": "Open",
+    "studentName": "Arjun Karthik",
+    "studentEmail": "arjun.k@dataalcott.edu",
+    "studentId": "CS2024018",
+    "createdAt": "2026-12-22T03:45:00.000Z",
+    "updatedAt": "2026-12-22T03:45:00.000Z",
+    "replies": [
+      {
+        "id": "rep-1",
+        "author": "Alcott Campus Assistant",
+        "role": "system",
+        "message": "Ticket created from Student Chat escalation and routed to the Examination Cell.",
+        "timestamp": "2026-12-22T03:45:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "TKT-1040",
+    "subject": "Tuition fee receipt discrepancy after UPI payment",
+    "description": "Amount ₹72,500 was debited via UPI yesterday evening, transaction shows successful, but portal balance still displays pending.",
+    "category": "Fees & Scholarships",
+    "priority": "Urgent",
+    "status": "In Progress",
+    "studentName": "Meera Nair",
+    "studentEmail": "meera.nair@dataalcott.edu",
+    "studentId": "AI2024042",
+    "createdAt": "2026-12-21T08:50:00.000Z",
+    "updatedAt": "2026-12-22T04:35:00.000Z",
+    "replies": [
+      {
+        "id": "rep-2",
+        "author": "Suriya Priyan",
+        "role": "admin",
+        "message": "We have forwarded your UPI reference number to the Accounts reconciliation team. Expect confirmation within 4 hours.",
+        "timestamp": "2026-12-22T04:35:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "TKT-1039",
+    "subject": "Request to switch from Twin-Sharing Non-AC to AC room",
+    "description": "Looking to upgrade my room allocation in Block C for the upcoming even semester due to summer heat.",
+    "category": "Hostel & Dining",
+    "priority": "Medium",
+    "status": "Open",
+    "studentName": "Rohan Kulkarni",
+    "studentEmail": "rohan.k@dataalcott.edu",
+    "studentId": "EC2023104",
+    "createdAt": "2026-12-20T06:00:00.000Z",
+    "updatedAt": "2026-12-20T06:00:00.000Z",
+    "replies": []
+  },
+  {
+    "id": "TKT-1038",
+    "subject": "IEEE Digital Library VPN login error",
+    "description": "Getting authentication failed when connecting to the off-campus VPN from home broadband.",
+    "category": "Library Services",
+    "priority": "Low",
+    "status": "Resolved",
+    "studentName": "Divya Subramanian",
+    "studentEmail": "divya.s@dataalcott.edu",
+    "studentId": "IT2023077",
+    "createdAt": "2026-12-18T10:40:00.000Z",
+    "updatedAt": "2026-12-19T04:30:00.000Z",
+    "replies": [
+      {
+        "id": "rep-3",
+        "author": "Suriya Priyan",
+        "role": "admin",
+        "message": "Your VPN token was reset and emailed to your institutional address. Please re-import the profile.",
+        "timestamp": "2026-12-19T04:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "TKT-1037",
+    "subject": "Bonafide certificate required for education loan",
+    "description": "Need a signed bonafide certificate mentioning the 4-year fee estimate for SBI education loan processing.",
+    "category": "General & Contact",
+    "priority": "Medium",
+    "status": "Resolved",
+    "studentName": "Vikramaditya Rao",
+    "studentEmail": "vikram.rao@dataalcott.edu",
+    "studentId": "CS2025009",
+    "createdAt": "2026-12-16T04:30:00.000Z",
+    "updatedAt": "2026-12-17T10:10:00.000Z",
+    "replies": [
+      {
+        "id": "rep-4",
+        "author": "Suriya Priyan",
+        "role": "admin",
+        "message": "Approved and signed. You can collect the sealed copy from Admin Block Desk 2.",
+        "timestamp": "2026-12-17T10:10:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "TKT-1036",
+    "subject": "Bus pass route update for Zone 3",
+    "description": "Relocated closer to Velachery main stop; requesting route reassignment from Route 14 to Route 9.",
+    "category": "Campus Facilities",
+    "priority": "Low",
+    "status": "Closed",
+    "studentName": "Ananya Sharma",
+    "studentEmail": "ananya.s@dataalcott.edu",
+    "studentId": "DS2024055",
+    "createdAt": "2026-12-14T06:45:00.000Z",
+    "updatedAt": "2026-12-15T08:30:00.000Z",
+    "replies": [
+      {
+        "id": "rep-5",
+        "author": "Suriya Priyan",
+        "role": "admin",
+        "message": "Route updated to Bus 09. Your digital pass reflects the change.",
+        "timestamp": "2026-12-15T08:30:00.000Z"
+      }
+    ]
+  }
+]

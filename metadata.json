@@ -1,0 +1,6 @@
+{
+  "name": "AI Student Helpdesk Chatbot",
+  "description": "Intelligent NLP-powered student helpdesk chatbot and analytics dashboard for Data Alcott Systems (AI-EI-006).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

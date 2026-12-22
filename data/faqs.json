@@ -1,0 +1,581 @@
+[
+  {
+    "id": "faq-adm-01",
+    "intent": "admission_process",
+    "category": "Admissions",
+    "question": "How do I apply for admission?",
+    "answer": "Applications are submitted online through the Admissions Portal at admissions.dataalcott.edu. Create an applicant account, upload your 10th/12th marksheets, transfer certificate, and passport photo, pay the ₹750 application fee, and schedule your counseling slot. Merit lists are published every Friday during the admission cycle.",
+    "patterns": [
+      "how to apply for admission",
+      "admission procedure",
+      "what is the admission process",
+      "how can i join this college",
+      "where do i submit my application",
+      "steps to get admitted",
+      "new student admission form",
+      "apply online admission"
+    ],
+    "tags": [
+      "admission",
+      "apply",
+      "application",
+      "enrollment"
+    ],
+    "hitCount": 64,
+    "updatedAt": "2026-12-10T04:00:00.000Z"
+  },
+  {
+    "id": "faq-adm-02",
+    "intent": "admission_eligibility",
+    "category": "Admissions",
+    "question": "What are the admission eligibility requirements?",
+    "answer": "For undergraduate engineering (B.Tech), applicants require a minimum of 60% aggregate in Physics, Chemistry, and Mathematics in Class 12 or equivalent. For M.Tech and MCA programs, a relevant bachelor’s degree with at least 60% marks (55% for reserved categories) plus a valid entrance score is required.",
+    "patterns": [
+      "admission eligibility criteria",
+      "eligibility requirements for btech",
+      "minimum marks required for admission",
+      "what percentage is needed to join",
+      "do i qualify for admission",
+      "requirements for mca and mtech",
+      "cutoff marks for admission"
+    ],
+    "tags": [
+      "eligibility",
+      "cutoff",
+      "marks",
+      "criteria"
+    ],
+    "hitCount": 52,
+    "updatedAt": "2026-12-12T05:45:00.000Z"
+  },
+  {
+    "id": "faq-adm-03",
+    "intent": "admission_documents",
+    "category": "Admissions",
+    "question": "What documents are required during admission verification?",
+    "answer": "Bring original copies plus two self-attested photocopies of: Class 10 and 12 marksheets, Transfer Certificate (TC), Migration Certificate (if applicable), Community Certificate, Aadhaar/Passport ID, Entrance Exam Scorecard, and 4 recent passport-sized photographs.",
+    "patterns": [
+      "documents required for admission",
+      "what certificates should i bring",
+      "admission verification checklist",
+      "transfer certificate required",
+      "list of documents needed to enroll",
+      "required paperwork for joining"
+    ],
+    "tags": [
+      "documents",
+      "certificates",
+      "verification",
+      "marksheet"
+    ],
+    "hitCount": 38,
+    "updatedAt": "2026-12-08T08:30:00.000Z"
+  },
+  {
+    "id": "faq-adm-04",
+    "intent": "admission_deadlines",
+    "category": "Admissions",
+    "question": "When is the last date to apply for admissions?",
+    "answer": "Early admission applications close on May 31, and the regular admission window stays open until July 15. Late applications may be considered against vacant seats until August 5 with a ₹500 processing fee.",
+    "patterns": [
+      "admission last date",
+      "application deadline",
+      "when does admission close",
+      "last date to apply",
+      "admission important dates",
+      "when can i enroll"
+    ],
+    "tags": [
+      "deadline",
+      "last date",
+      "admission schedule"
+    ],
+    "hitCount": 41,
+    "updatedAt": "2026-12-16T04:30:00.000Z"
+  },
+  {
+    "id": "faq-crs-01",
+    "intent": "courses_offered",
+    "category": "Courses",
+    "question": "What courses and degree programs are offered?",
+    "answer": "We offer Undergraduate programs in B.Tech (Computer Science, AI & Data Science, Electronics & Communication, Information Technology, Mechanical, Civil), BCA, and B.Sc Data Science. Postgraduate programs include M.Tech (AI & ML, Cybersecurity), MCA, M.Sc Data Analytics, and MBA.",
+    "patterns": [
+      "what courses are available",
+      "list of programs offered",
+      "which branches are in btech",
+      "departments in this college",
+      "do you have ai and data science course",
+      "postgraduate degrees offered",
+      "available undergraduate courses"
+    ],
+    "tags": [
+      "courses",
+      "programs",
+      "branches",
+      "degrees",
+      "departments"
+    ],
+    "hitCount": 59,
+    "updatedAt": "2026-12-14T06:50:00.000Z"
+  },
+  {
+    "id": "faq-crs-02",
+    "intent": "course_syllabus",
+    "category": "Courses",
+    "question": "Where can I download the syllabus and curriculum?",
+    "answer": "Updated semester-wise syllabi and credit structures are available on the Student Portal under Academics → Curriculum & Syllabus. Each subject page includes lecture plans, recommended textbooks, and lab manuals in PDF format.",
+    "patterns": [
+      "download syllabus pdf",
+      "where to find course syllabus",
+      "curriculum for semester",
+      "subject list and credits",
+      "lab manual download",
+      "academic syllabus link"
+    ],
+    "tags": [
+      "syllabus",
+      "curriculum",
+      "credits",
+      "pdf"
+    ],
+    "hitCount": 34,
+    "updatedAt": "2026-12-07T11:15:00.000Z"
+  },
+  {
+    "id": "faq-crs-03",
+    "intent": "attendance_policy",
+    "category": "Courses",
+    "question": "What is the minimum attendance requirement?",
+    "answer": "Students must maintain a minimum of 75% attendance in each theory and laboratory course to be eligible for end-semester examinations. Medical condonation up to 10% (down to 65%) may be granted by the Academic Dean upon submitting valid hospital records within 5 working days.",
+    "patterns": [
+      "minimum attendance required",
+      "attendance policy percentage",
+      "what if attendance is below 75",
+      "medical leave attendance condonation",
+      "shortage of attendance rules",
+      "check attendance rules"
+    ],
+    "tags": [
+      "attendance",
+      "condonation",
+      "medical leave"
+    ],
+    "hitCount": 47,
+    "updatedAt": "2026-12-17T03:40:00.000Z"
+  },
+  {
+    "id": "faq-fee-01",
+    "intent": "tuition_fees",
+    "category": "Fees & Scholarships",
+    "question": "What is the tuition fee structure?",
+    "answer": "Annual tuition fees are: B.Tech (CSE / AI & DS) ₹1,45,000; B.Tech (Other branches) ₹1,25,000; BCA / B.Sc ₹78,000; MCA / M.Sc ₹95,000; MBA ₹1,60,000. Examination fees (₹2,200/semester) and bus/hostel charges are billed separately.",
+    "patterns": [
+      "tuition fee structure",
+      "how much is the college fee",
+      "semester fees for btech",
+      "annual fee details",
+      "course fee breakdown",
+      "cost of mba or mca",
+      "fee for ai and data science"
+    ],
+    "tags": [
+      "fees",
+      "tuition",
+      "cost",
+      "structure"
+    ],
+    "hitCount": 73,
+    "updatedAt": "2026-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "faq-fee-02",
+    "intent": "fee_payment",
+    "category": "Fees & Scholarships",
+    "question": "How do I pay my semester fees online?",
+    "answer": "Log in to the Student Portal → Finance → Pay Fees. You can pay via UPI, Net Banking, Credit/Debit Card, or NEFT/RTGS challan. Receipts are generated instantly. Installment plans (two equal halves per semester) are available upon request at the Accounts Office before the due date.",
+    "patterns": [
+      "how to pay semester fees",
+      "online fee payment link",
+      "fee payment options upi card",
+      "download fee receipt",
+      "can i pay fees in installments",
+      "late fee penalty",
+      "where to pay tuition"
+    ],
+    "tags": [
+      "payment",
+      "upi",
+      "receipt",
+      "installment"
+    ],
+    "hitCount": 61,
+    "updatedAt": "2026-12-19T05:15:00.000Z"
+  },
+  {
+    "id": "faq-fee-03",
+    "intent": "scholarships",
+    "category": "Fees & Scholarships",
+    "question": "What scholarships and financial aid are available?",
+    "answer": "Merit Scholarships cover 25%–100% of tuition fees for students scoring above 90% in Class 12 or maintaining a CGPA above 9.0. Need-based financial aid, First-Graduate Grants, Sports Excellence waivers, and government scholarships (NSP) are also supported via the Scholarship Cell.",
+    "patterns": [
+      "are scholarships available",
+      "how to apply for scholarship",
+      "merit scholarship criteria",
+      "financial aid for students",
+      "fee waiver options",
+      "government scholarship portal",
+      "discount on tuition fee"
+    ],
+    "tags": [
+      "scholarship",
+      "financial aid",
+      "merit",
+      "waiver"
+    ],
+    "hitCount": 49,
+    "updatedAt": "2026-12-15T07:45:00.000Z"
+  },
+  {
+    "id": "faq-fee-04",
+    "intent": "fee_refund",
+    "category": "Fees & Scholarships",
+    "question": "What is the fee refund and withdrawal policy?",
+    "answer": "Withdrawals submitted before classes commence receive a 100% refund minus a ₹1,000 processing fee. Withdrawals within 15 days of commencement receive 80%, and within 30 days receive 50%. Refunds are credited directly to the registered bank account within 14 working days.",
+    "patterns": [
+      "fee refund policy",
+      "how to get refund after withdrawal",
+      "cancel admission refund",
+      "caution deposit refund",
+      "when will refund be credited"
+    ],
+    "tags": [
+      "refund",
+      "withdrawal",
+      "cancel",
+      "deposit"
+    ],
+    "hitCount": 22,
+    "updatedAt": "2026-12-04T05:30:00.000Z"
+  },
+  {
+    "id": "faq-exm-01",
+    "intent": "exam_schedule",
+    "category": "Examinations",
+    "question": "When are the semester exams scheduled?",
+    "answer": "Odd-semester final examinations take place in late November to mid-December, and even-semester examinations run from late April to May. Mid-semester internal assessments occur 7 weeks into each semester. Exact subject timetables are posted 3 weeks before exams on the Examination Portal.",
+    "patterns": [
+      "when are semester exams",
+      "exam timetable schedule",
+      "next exam dates",
+      "internal assessment dates",
+      "end semester exam calendar",
+      "final exam schedule"
+    ],
+    "tags": [
+      "exam",
+      "schedule",
+      "timetable",
+      "dates"
+    ],
+    "hitCount": 55,
+    "updatedAt": "2026-12-20T10:30:00.000Z"
+  },
+  {
+    "id": "faq-exm-02",
+    "intent": "hall_ticket",
+    "category": "Examinations",
+    "question": "How do I download my exam hall ticket?",
+    "answer": "Hall tickets (admit cards) are released 7 days before examinations on the Student Portal under Examinations → Hall Ticket. Ensure you have zero pending fee dues and at least 75% attendance. Carry a printed copy along with your physical Student ID card to the exam hall.",
+    "patterns": [
+      "download hall ticket",
+      "admit card not showing",
+      "where to get exam admit card",
+      "hall ticket release date",
+      "print exam pass"
+    ],
+    "tags": [
+      "hall ticket",
+      "admit card",
+      "exam pass"
+    ],
+    "hitCount": 44,
+    "updatedAt": "2026-12-16T09:00:00.000Z"
+  },
+  {
+    "id": "faq-exm-03",
+    "intent": "exam_results",
+    "category": "Examinations",
+    "question": "How do I check exam results and apply for revaluation?",
+    "answer": "Semester results are published within 21 working days of the final exam under Portal → Examinations → Results & CGPA. If you wish to apply for answer-script photocopy or revaluation, submit the request online within 7 days of result declaration along with a ₹400 fee per paper.",
+    "patterns": [
+      "how to check exam results",
+      "where to see cgpa and grades",
+      "revaluation process and fee",
+      "rechecking answer paper",
+      "supplementary backlog exam",
+      "when will results come out"
+    ],
+    "tags": [
+      "results",
+      "cgpa",
+      "revaluation",
+      "grades",
+      "backlog"
+    ],
+    "hitCount": 46,
+    "updatedAt": "2026-12-17T11:40:00.000Z"
+  },
+  {
+    "id": "faq-hst-01",
+    "intent": "hostel_facilities",
+    "category": "Hostel & Dining",
+    "question": "What hostel facilities and room types are available?",
+    "answer": "Separate on-campus residences are available for men and women with options for Single AC, Twin-Sharing AC/Non-AC, and Four-Sharing rooms. Every block includes high-speed Wi-Fi, 24/7 power backup, RO drinking water, laundry rooms, study lounges, and biometric security access.",
+    "patterns": [
+      "hostel facilities available",
+      "types of hostel rooms",
+      "is wifi available in hostel",
+      "girls and boys hostel details",
+      "ac room hostel accommodation",
+      "campus residence facilities"
+    ],
+    "tags": [
+      "hostel",
+      "rooms",
+      "accommodation",
+      "wifi"
+    ],
+    "hitCount": 48,
+    "updatedAt": "2026-12-13T04:30:00.000Z"
+  },
+  {
+    "id": "faq-hst-02",
+    "intent": "hostel_fees_mess",
+    "category": "Hostel & Dining",
+    "question": "What are the hostel and mess dining fees?",
+    "answer": "Annual hostel fees (inclusive of utilities) range from ₹68,000 (4-sharing Non-AC) to ₹1,18,000 (Single AC). The mess dining fee is ₹42,000 per academic year, covering breakfast, lunch, evening snacks, and dinner with both vegetarian and non-vegetarian menu options.",
+    "patterns": [
+      "hostel fee structure",
+      "mess food charges",
+      "how much does hostel cost",
+      "dining hall menu and fees",
+      "hostel and food price per year",
+      "veg non veg mess"
+    ],
+    "tags": [
+      "hostel fee",
+      "mess",
+      "dining",
+      "food"
+    ],
+    "hitCount": 42,
+    "updatedAt": "2026-12-11T08:15:00.000Z"
+  },
+  {
+    "id": "faq-hst-03",
+    "intent": "hostel_rules",
+    "category": "Hostel & Dining",
+    "question": "What are the hostel curfew and leave pass rules?",
+    "answer": "Hostel entry curfew is 9:30 PM on weekdays and 10:00 PM on weekends. Overnight or weekend home-leave passes must be submitted via the Hostel Portal at least 24 hours in advance for automatic parent/guardian SMS confirmation and warden approval.",
+    "patterns": [
+      "hostel curfew timing",
+      "how to apply for hostel leave pass",
+      "outing permission rules",
+      "late entry hostel",
+      "warden contact rules"
+    ],
+    "tags": [
+      "curfew",
+      "leave pass",
+      "warden",
+      "outing"
+    ],
+    "hitCount": 27,
+    "updatedAt": "2026-12-06T09:30:00.000Z"
+  },
+  {
+    "id": "faq-lib-01",
+    "intent": "library_timings",
+    "category": "Library Services",
+    "question": "What are the library opening hours and book borrowing rules?",
+    "answer": "The Central Library is open Monday–Saturday from 8:00 AM to 9:00 PM, and Sundays from 9:00 AM to 5:00 PM (extended to 11:30 PM during exam weeks). Undergraduate students may borrow up to 4 books for 14 days; postgraduate students may borrow up to 6 books for 21 days.",
+    "patterns": [
+      "library opening hours",
+      "library timings on sunday",
+      "how many books can i borrow",
+      "book renewal period",
+      "library late return fine",
+      "when does library close"
+    ],
+    "tags": [
+      "library",
+      "timings",
+      "borrow",
+      "books",
+      "renewal"
+    ],
+    "hitCount": 39,
+    "updatedAt": "2026-12-14T04:10:00.000Z"
+  },
+  {
+    "id": "faq-lib-02",
+    "intent": "digital_library",
+    "category": "Library Services",
+    "question": "How do I access e-books, IEEE journals, and digital library resources?",
+    "answer": "Access IEEE Xplore, Springer, ACM Digital Library, and over 45,000 e-books at elibrary.dataalcott.edu using your institutional email login. Off-campus access works seamlessly through the campus VPN credentials provided by the IT Helpdesk.",
+    "patterns": [
+      "digital library access",
+      "ieee journal login",
+      "download ebooks online",
+      "research papers access",
+      "off campus library vpn",
+      "online journals portal"
+    ],
+    "tags": [
+      "elibrary",
+      "journals",
+      "ieee",
+      "ebooks",
+      "research"
+    ],
+    "hitCount": 28,
+    "updatedAt": "2026-12-09T06:30:00.000Z"
+  },
+  {
+    "id": "faq-plc-01",
+    "intent": "placement_stats",
+    "category": "Placements & Careers",
+    "question": "What are the placement statistics and top recruiters?",
+    "answer": "Last academic year achieved a 93.4% placement rate across eligible graduates, with an average package of ₹7.8 LPA and highest package of ₹32.5 LPA. Top recruiters include Microsoft, TCS Digital, Infosys, Zoho, Cognizant, Deloitte, Amazon, and Bosch.",
+    "patterns": [
+      "placement statistics",
+      "highest and average package",
+      "top companies hiring",
+      "placement percentage rate",
+      "who are the recruiters",
+      "campus placement record"
+    ],
+    "tags": [
+      "placements",
+      "package",
+      "recruiters",
+      "salary",
+      "jobs"
+    ],
+    "hitCount": 68,
+    "updatedAt": "2026-12-19T05:50:00.000Z"
+  },
+  {
+    "id": "faq-plc-02",
+    "intent": "internship_support",
+    "category": "Placements & Careers",
+    "question": "Does the college provide internship assistance and training?",
+    "answer": "Yes! The Training & Placement Cell runs mandatory aptitude, coding, mock interview, and resume workshops starting from Semester 4. Students also receive curated summer internship referrals and academic credit approval for verified 6–12 week industry internships.",
+    "patterns": [
+      "internship assistance college",
+      "placement training workshops",
+      "how to get summer internship",
+      "mock interviews and resume help",
+      "career cell support"
+    ],
+    "tags": [
+      "internship",
+      "training",
+      "career",
+      "mock interview"
+    ],
+    "hitCount": 36,
+    "updatedAt": "2026-12-12T08:45:00.000Z"
+  },
+  {
+    "id": "faq-fac-01",
+    "intent": "campus_transport",
+    "category": "Campus Facilities",
+    "question": "Are college bus and transport services available?",
+    "answer": "Yes, 28 GPS-tracked college bus routes cover major city zones from 6:45 AM to 8:15 AM, returning at 4:45 PM. Annual transport pass fees vary between ₹18,000 and ₹32,000 depending on distance zone. Apply online under Portal → Facilities → Transport Pass.",
+    "patterns": [
+      "college bus routes",
+      "transport pass fee",
+      "shuttle timings campus",
+      "parking for student vehicles",
+      "how to apply for bus pass"
+    ],
+    "tags": [
+      "bus",
+      "transport",
+      "shuttle",
+      "parking"
+    ],
+    "hitCount": 31,
+    "updatedAt": "2026-12-08T05:20:00.000Z"
+  },
+  {
+    "id": "faq-fac-02",
+    "intent": "wifi_it_support",
+    "category": "Campus Facilities",
+    "question": "How do I connect to campus Wi-Fi or reset my student portal password?",
+    "answer": "Connect to the \"Alcott-Secure\" WPA2-Enterprise network using your Student ID and portal password. For password resets, use \"Forgot Password\" at portal.dataalcott.edu or visit the IT Support Desk in Academic Block B, Room 104 (Mon–Fri, 9:00 AM–5:30 PM).",
+    "patterns": [
+      "campus wifi login password",
+      "forgot student portal password",
+      "reset college email account",
+      "it support desk location",
+      "internet not working hostel"
+    ],
+    "tags": [
+      "wifi",
+      "password",
+      "portal",
+      "it support",
+      "email"
+    ],
+    "hitCount": 43,
+    "updatedAt": "2026-12-15T10:50:00.000Z"
+  },
+  {
+    "id": "faq-gen-01",
+    "intent": "bonafide_transcript",
+    "category": "General & Contact",
+    "question": "How do I request a bonafide certificate or official transcript?",
+    "answer": "Submit a digital request under Student Portal → Services → Certificates. Standard Bonafide Certificates are issued within 2 working days (free of charge). Official sealed Transcripts take 5 working days (₹300 per copy) and can be collected from the Registrar Office or mailed domestically.",
+    "patterns": [
+      "how to get bonafide certificate",
+      "apply for official transcript",
+      "study certificate request",
+      "registrar office certificate",
+      "character certificate"
+    ],
+    "tags": [
+      "bonafide",
+      "transcript",
+      "certificate",
+      "registrar"
+    ],
+    "hitCount": 35,
+    "updatedAt": "2026-12-10T07:30:00.000Z"
+  },
+  {
+    "id": "faq-gen-02",
+    "intent": "contact_helpdesk",
+    "category": "General & Contact",
+    "question": "How can I contact the student helpdesk or campus offices?",
+    "answer": "Reach the Student Helpdesk Monday–Saturday from 9:00 AM to 5:30 PM at helpdesk@dataalcott.edu or call +91 44 2815 4400. Visit in person at Admin Block, Ground Floor, Desk 2. For urgent after-hours hostel or medical emergencies, call Campus Security at +91 44 2815 4499.",
+    "patterns": [
+      "contact helpdesk phone number",
+      "email address of college office",
+      "office working hours",
+      "where is the admin block",
+      "emergency security number",
+      "speak to human advisor"
+    ],
+    "tags": [
+      "contact",
+      "phone",
+      "email",
+      "office hours",
+      "support"
+    ],
+    "hitCount": 40,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  }
+]

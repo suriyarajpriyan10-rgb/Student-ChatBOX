@@ -1,0 +1,17 @@
+{
+  "botName": "Alcott Campus Assistant",
+  "institutionName": "Data Alcott Institute of Technology",
+  "welcomeMessage": "Hello! I am your AI Student Helpdesk Assistant. Ask me anything about admissions, courses, tuition fees, scholarships, exams, hostel facilities, library services, or campus placements.",
+  "fallbackMessage": "I could not confidently match your query to our current FAQ knowledge base. You can try one of the suggested questions below or click \"Raise Ticket\" to escalate this directly to a student support advisor.",
+  "confidenceThreshold": 0.42,
+  "enableStopwords": true,
+  "enableStemming": true,
+  "enableEntityExtraction": true,
+  "enableGeminiFallback": false,
+  "defaultTheme": "dark",
+  "adminName": "Suriya Priyan",
+  "adminRole": "AI & Data Science Intern (DAS017656)",
+  "adminEmail": "suriya.priyan@dataalcott.edu",
+  "contactEmail": "helpdesk@dataalcott.edu",
+  "contactPhone": "+91 44 2815 4400"
+}
